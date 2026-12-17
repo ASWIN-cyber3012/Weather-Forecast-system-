@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weather Forecast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Weather forecast</h1>
+<p class="sub">Search any city for current conditions and the next seven days.</p>
+
+<form id="searchForm" autocomplete="off">
+<input id="city" type="search" placeholder="Enter a city, e.g. Mumbai" aria-label="City name" required>
+<button type="submit">Search</button>
+<button type="button" id="locBtn" class="ghost">Use my location</button>
+</form>
+<div id="recent" class="recent"></div>
+<p id="status" role="status"></p>
+
+<section id="result" hidden>
+<div class="now">
+<div>
+<h2 id="place"></h2>
+<div class="temp"><span id="temp"></span><button id="unitBtn" class="ghost sm" aria-label="Switch temperature unit">°C</button></div>
+<p id="desc"></p>
+</div>
+<div id="icon" class="icon" aria-hidden="true"></div>
+</div>
+<ul class="details">
+<li><b id="feels"></b><span>Feels like</span></li>
+<li><b id="hum"></b><span>Humidity</span></li>
+<li><b id="wind"></b><span>Wind</span></li>
+</ul>
+<h3>7-day forecast</h3>
+<div id="days" class="days"></div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
